@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A compact disc on a 108dp adaptive canvas (safe zone 66dp). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- disc -->
+    <path android:fillColor="#E8E6F5"
+        android:pathData="M54,30 A24,24 0 1,1 53.99,30 Z" />
+    <!-- shine -->
+    <path android:fillColor="#B9B3E6"
+        android:pathData="M54,36 A18,18 0 0,1 72,54 L66,54 A12,12 0 0,0 54,42 Z" />
+    <!-- label ring -->
+    <path android:fillColor="#E0A84A"
+        android:pathData="M54,45 A9,9 0 1,1 53.99,45 Z" />
+    <!-- hole -->
+    <path android:fillColor="#3E3A7A"
+        android:pathData="M54,51 A3,3 0 1,1 53.99,51 Z" />
+</vector>
